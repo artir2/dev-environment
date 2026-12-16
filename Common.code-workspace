@@ -1,0 +1,171 @@
+{
+  "folders": [
+    {
+      "name": "Environment",
+      "path": "."
+    },
+    {
+      "name": "AI Engineering Supervisor",
+      "path": "../ai-engineering-supervisor"
+    },
+    {
+      "name": "CPP",
+      "path": "../CPP"
+    },
+    {
+      "path": "../k8s"
+    },
+    {
+      "path": "../python"
+    },
+    {
+      "path": "../roblox_projects"
+    },
+    {
+      "path": "../roblox"
+    }
+  ],
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "AI: Check tools",
+        "type": "process",
+        "command": "bash",
+        "args": [
+          "${workspaceFolder:Environment}/scripts/check-ai-tools.sh"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:Environment}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "AI: Open codex",
+        "type": "process",
+        "command": "codex",
+        "options": {
+          "cwd": "${fileDirname}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "AI: Open gemini",
+        "type": "process",
+        "command": "gemini",
+        "options": {
+          "cwd": "${fileDirname}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "AI: Open cursor",
+        "type": "process",
+        "command": "cursor-agent",
+        "options": {
+          "cwd": "${fileDirname}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "AI: Open copilot",
+        "type": "process",
+        "command": "copilot",
+        "options": {
+          "cwd": "${fileDirname}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "AI: Open claude",
+        "type": "process",
+        "command": "claude",
+        "options": {
+          "cwd": "${fileDirname}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "Roblox: Start sync",
+        "type": "process",
+        "command": "rojo",
+        "args": [
+          "serve",
+          "default.project.json"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:roblox}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "Roblox: Check project",
+        "type": "process",
+        "command": "rojo",
+        "args": [
+          "build",
+          "default.project.json",
+          "--output",
+          "/tmp/cpp-roblox-check.rbxlx"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:roblox}"
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      }
+    ]
+  },
+  "settings": {
+    "files.associations": {
+      "*.luau": "luau"
+    },
+    "[python]": {
+      "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "[lua]": {
+      "editor.defaultFormatter": "JohnnyMorganz.stylua"
+    },
+    "[luau]": {
+      "editor.defaultFormatter": "JohnnyMorganz.stylua"
+    },
+    "[c]": {
+      "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "[cpp]": {
+      "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "luau-lsp.studioPlugin.enabled": true,
+    "cmake.configureOnOpen": false,
+    "git.enabled": true,
+    "git.autoRepositoryDetection": true,
+    "scm.repositories.visible": 10
+  }
+}

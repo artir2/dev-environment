@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "Continue.continue",
+    "GitHub.copilot-chat",
+    "JohnnyMorganz.luau-lsp",
+    "JohnnyMorganz.stylua",
+    "charliermarsh.ruff",
+    "evaera.vscode-rojo",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-vscode.cmake-tools",
+    "ms-vscode.cpptools",
+    "openai.chatgpt",
+    "sumneko.lua"
+  ]
+}

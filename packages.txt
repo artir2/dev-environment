@@ -1,0 +1,13 @@
+build-essential
+ca-certificates
+cmake
+curl
+gdb
+git
+openssh-client
+python3
+python3-pytest
+python3-venv
+unzip
+xz-utils
+bubblewrap

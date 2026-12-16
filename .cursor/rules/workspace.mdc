@@ -1,0 +1,7 @@
+---
+description: Shared repository AI procedures
+alwaysApply: true
+---
+
+Read and follow `.github/AI.md` and `.github/agents/cursor/README.md`
+before working in this repository.

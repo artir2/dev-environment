@@ -1,0 +1,6 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.tools/
+.github/agents/handoff.local.md

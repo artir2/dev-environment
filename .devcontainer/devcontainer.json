@@ -1,0 +1,48 @@
+{
+  "name": "Development environment",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Continue.continue",
+        "GitHub.copilot-chat",
+        "JohnnyMorganz.luau-lsp",
+        "JohnnyMorganz.stylua",
+        "charliermarsh.ruff",
+        "evaera.vscode-rojo",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpptools",
+        "openai.chatgpt",
+        "sumneko.lua"
+      ],
+      "settings": {
+        "cmake.configureOnOpen": false
+      }
+    },
+    "codespaces": {
+      "repositories": {
+        "artir2/python": {
+          "permissions": {
+            "contents": "read"
+          }
+        }
+      }
+    }
+  },
+  "forwardPorts": [
+    34872
+  ],
+  "portsAttributes": {
+    "34872": {
+      "label": "Roblox Rojo sync",
+      "onAutoForward": "notify",
+      "requireLocalPort": true
+    }
+  }
+}
